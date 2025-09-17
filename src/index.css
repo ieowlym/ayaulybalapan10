@@ -5,3 +5,7 @@
         @apply font-sans bg-slate-50;
     }
 }
+
+body {
+    background-color: white;
+}
